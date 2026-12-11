@@ -84,4 +84,4 @@ params:
     width: normal
   editURL:
     enable: true
-    base: "https://github.com/go-attest/edit/main/content/en"
+    base: "https://github.com/go-attest/docs/edit/main/content"
